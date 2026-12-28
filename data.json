@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "name": "Permit Cost Guide",
+  "url": "https://permitcostguide.com/",
+  "updated": "2026-12-27",
+  "description": "Deck cost and permit-fee estimates for North DFW, Texas, from dated official and local sources. Estimates only; confirm with city.",
+  "materials_per_sqft_installed_usd": {
+    "pine": [
+      25,
+      35
+    ],
+    "cedar": [
+      30,
+      45
+    ],
+    "composite": [
+      40,
+      65
+    ],
+    "pvc_premium_composite": [
+      50,
+      75
+    ]
+  },
+  "railing_per_linear_ft_usd": {
+    "wood": 55,
+    "aluminum": 78,
+    "composite": 100
+  },
+  "cities": [
+    {
+      "name": "Frisco, TX",
+      "url": "https://permitcostguide.com/frisco/",
+      "permit_required": "Plan on yes; no general deck exemption",
+      "fee_basis": "$75 + $0.59/sq ft, cap $550",
+      "example_16x12_permit_usd": 188.28,
+      "phone": "(972) 292-5301"
+    },
+    {
+      "name": "Plano, TX",
+      "url": "https://permitcostguide.com/plano/",
+      "permit_required": "If deck >30 inches above grade",
+      "fee_basis": "Alteration $0.48/sq ft (min $40) + $45 plan review, or accessory <400 sq ft $75 \u2014 confirm classification",
+      "example_16x12_permit_usd": "~137.16 or 75"
+    },
+    {
+      "name": "McKinney, TX",
+      "url": "https://permitcostguide.com/mckinney/",
+      "permit_required": "Generally yes; detached <120 sq ft carve-out",
+      "fee_basis": "Alteration $0.68/sq ft + $100 plan review \u2014 confirm",
+      "example_16x12_permit_usd": "~230.56"
+    },
+    {
+      "name": "Allen, TX",
+      "url": "https://permitcostguide.com/allen/",
+      "permit_required": "Exempt only if <200 sq ft, <=30 inches, detached, not serving exit door",
+      "fee_basis": "Accessory $75 (120-200 sq ft) / $125 (201-400 sq ft) \u2014 confirm",
+      "example_16x12_permit_usd": "75 or 0 if exempt"
+    }
+  ],
+  "worked_example": {
+    "deck": "16x12 ft composite, 192 sq ft",
+    "build_range_usd": [
+      7680,
+      12480
+    ],
+    "note": "Before railing, stairs, demolition; permit varies by city"
+  },
+  "sources": [
+    {
+      "name": "TX Fence & Deck Dallas deck cost 2026",
+      "url": "https://www.txfencedeck.com/blog/deck-cost-dallas-tx-2026/",
+      "updated": "2026-12-25"
+    },
+    {
+      "name": "i30 Builders deck prices by size DFW",
+      "url": "https://www.i30builders.com/blog/deck-prices-by-size-dfw/",
+      "date": "2026-12-26"
+    }
+  ],
+  "disclosure": "No ads, affiliate links, paid placements, or personal data collection as of 2026-12-27. Quote matching not live."
+}

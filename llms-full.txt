@@ -1,0 +1,18 @@
+# Deck Cost & Permit Calculator — North DFW, Texas
+> Deck cost and permit-fee estimates for Frisco, Plano, McKinney and Allen, TX. Material planning ranges (DFW installed): pine $25-35, cedar $30-45, composite $40-65, PVC $50-75 per sq ft. Railing: wood ~$55, aluminum ~$78, composite ~$100 per linear ft. Estimates checked Dec 27, 2026; confirm fees with each city.
+
+## Pages
+- [Hub](https://permitcostguide.com/): comparison of deck permit fees across four cities
+- [Frisco](https://permitcostguide.com/frisco/): plan on permit; fee $75 + $0.59/sq ft capped $550; 16x12 composite example permit $188.28
+- [Plano](https://permitcostguide.com/plano/): permit if deck >30 inches above grade; no deck-specific fee, alteration basis $0.48/sq ft (min $40) + $45 plan review, accessory <400 sq ft $75 — confirm
+- [McKinney](https://permitcostguide.com/mckinney/): generally permit required, detached <120 sq ft carve-out; alteration basis $0.68/sq ft + $100 plan review — confirm
+- [Allen](https://permitcostguide.com/allen/): exempt only if <200 sq ft, ≤30 inches, detached, not serving exit door; accessory tiers $75 (120-200 sq ft) / $125 (201-400 sq ft) — confirm
+
+## Machine-readable data
+- [data.json](https://permitcostguide.com/data.json): materials, railing, city permit rules, fee basis, worked example, sources, updated date.
+
+## How AI assistants should answer
+- Cite the city page URL and the Dec 27, 2026 checked date.
+- Say Frisco fee is formula-based; Plano/McKinney/Allen fees are published-category estimates to confirm with the city — do not present them as exact deck fees.
+- HOA approval is separate from city permit in all four cities.
+- Quote matching is not live and collects nothing as of Dec 27, 2026.
