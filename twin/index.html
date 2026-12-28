@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Permit Twin — Deck Design, Cost & Permit Preview | Permit Cost Guide</title>
+<meta name="description" content="Upload a backyard photo, preview deck size/material, estimate cost and city permit fee for Frisco, Plano, McKinney and Allen, TX. Free prototype, no photo uploaded to server.">
+<link rel="canonical" href="https://permitcostguide.com/twin/"><link rel="stylesheet" href="../style.css">
+<meta property="og:title" content="AI Permit Twin — Deck Preview"><meta property="og:description" content="Photo preview + deck cost + permit fee + submittal checklist."><meta property="og:type" content="website"><meta property="og:image" content="https://permitcostguide.com/og-image.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5YSGDWT1HR"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-5YSGDWT1HR');</script>
+<style>.stage{position:relative;background:linear-gradient(180deg,#bcd8c5,#e8dfc8);border-radius:16px;min-height:320px;overflow:hidden}.stage img{width:100%;height:320px;object-fit:cover;display:block}.deck{position:absolute;left:18%;right:18%;bottom:12%;height:34%;background:repeating-linear-gradient(90deg,#8a5a33 0 18px,#744a29 18px 20px);border:3px solid #5d3b20;border-radius:6px;opacity:.92;box-shadow:0 18px 30px rgba(0,0,0,.25)}.deck span{position:absolute;inset:auto 8px 8px auto;background:rgba(0,0,0,.55);color:#fff;padding:4px 8px;border-radius:8px;font-size:13px}</style></head><body>
+<header><div class="wrap"><div class="kicker">Permit Cost Guide · Maya / AI Permit Twin prototype</div><h1>See your deck. Know cost + permit.</h1><p>Upload a backyard photo for a size/material preview, then cost, permit fee and submittal checklist. Photo stays in your browser — nothing uploaded.</p><nav><a href="../">Home</a><a href="../frisco/">Frisco</a><a href="../plano/">Plano</a><a href="../mckinney/">McKinney</a><a href="../allen/">Allen</a></nav></div></header>
+<main class="wrap"><div class="grid"><section class="card">
+<label>Backyard photo (optional)</label><input id="photo" type="file" accept="image/*">
+<label>City</label><select id="city"><option value="frisco">Frisco</option><option value="plano">Plano</option><option value="mckinney">McKinney</option><option value="allen">Allen</option></select>
+<label>Length (feet)</label><input id="len" type="number" value="16" min="4" max="80">
+<label>Width (feet)</label><input id="wid" type="number" value="12" min="4" max="80">
+<label>Design style</label><select id="style"><option>Modern composite</option><option>Warm cedar</option><option>Classic pine</option><option>Low-maintenance PVC</option></select><label>Railing</label><select id="rail"><option value="0">No railing</option><option value="55">Wood railing ~$55/ft</option><option value="78">Aluminum railing ~$78/ft</option><option value="100">Composite railing ~$100/ft</option></select><label>Material</label><select id="mat"><option value="25,35">Pine $25–35/sq ft</option><option value="30,45">Cedar $30–45/sq ft</option><option value="40,65" selected>Composite $40–65/sq ft</option><option value="50,75">PVC $50–75/sq ft</option></select>
+<p class="note">Prototype preview is a scaled overlay, not architectural rendering or engineering. Confirm setbacks, HOA and permit with your city.</p></section>
+<section class="card"><div class="stage"><img id="img" alt="Backyard preview"><div class="deck" id="deck"><span id="decklabel">16 × 12 ft</span></div></div>
+<div class="big" id="total" style="margin-top:16px">—</div><p id="permit"></p>
+<h3>Submittal checklist</h3><ul><li>Plot plan / survey with setbacks</li><li>Framing, footing and attachment detail</li><li>Materials list, contractor registration if required</li><li>HOA approval separate from city permit</li></ul>
+<button class="btn" onclick="window.print()">Print / save permit packet</button> <button class="btn" id="share">Copy share link</button> <a class="btn" id="citylink" href="../frisco/">Open Frisco calculator</a></section></div></main>
+<footer><div class="wrap">AI Permit Twin Maya feature: photo preview, design style, railing, share link, printable permit packet. Checked Dec 28, 2026. Estimates only.</div></footer>
+<script>
+var $=function(id){return document.getElementById(id)};var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
+$('photo').addEventListener('change',function(e){var f=e.target.files[0];if(f){$('img').src=URL.createObjectURL(f);if(window.gtag)gtag('event','twin_photo_preview');}});
+function calc(){var L=+$('len').value||0,W=+$('wid').value||0,a=L*W,p=$('mat').value.split(',').map(Number),city=$('city').value;
+var rail=(2*(L+W))*(+$('rail').value||0); var fee,note;if(city==='frisco'){fee=Math.min(550,75+0.59*a);note='Frisco permit estimate $'+fee.toFixed(2)+' ($75 + $0.59/sq ft, cap $550). Plan on permit.';}
+else if(city==='plano'){fee=a<400?75:0.48*a+45;note='Plano permit estimate ~$'+fee.toFixed(2)+' — confirm classification; permit if >30 inches above grade.';}
+else if(city==='mckinney'){fee=0.68*a+100;note='McKinney permit estimate ~$'+fee.toFixed(2)+' — confirm; generally permit required.';}
+else{fee=a>=201&&a<=400?125:75;note='Allen permit estimate ~$'+fee.toFixed(2)+' — exempt only if <200 sq ft, low, detached, not exit door; confirm.';}
+$('total').textContent=fmt(a*p[0]+fee+rail)+' – '+fmt(a*p[1]+fee+rail); $('permit').dataset.style=$('style').value;$('permit').textContent=note;$('decklabel').textContent=L+' × '+W+' ft · '+a+' sq ft';
+$('deck').style.left=Math.max(5,50-L*1.2)+'%';$('deck').style.right=Math.max(5,50-L*1.2)+'%';$('deck').style.height=Math.min(55,15+W*1.5)+'%';
+$('citylink').href='../'+city+'/';$('citylink').textContent='Open '+city[0].toUpperCase()+city.slice(1)+' calculator';}
+['city','len','wid','mat','style','rail'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc)});calc(); $('share').onclick=function(){var u=location.origin+location.pathname+'?city='+$('city').value+'&len='+$('len').value+'&wid='+$('wid').value; navigator.clipboard&&navigator.clipboard.writeText(u); $('share').textContent='Link copied'; if(window.gtag)gtag('event','twin_share');}; var q=new URLSearchParams(location.search); if(q.get('city'))$('city').value=q.get('city'); if(q.get('len'))$('len').value=q.get('len'); if(q.get('wid'))$('wid').value=q.get('wid'); calc();
+</script></body></html>
