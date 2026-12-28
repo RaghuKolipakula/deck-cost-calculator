@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://deck-cost-calculator-676.pages.dev/sitemap.xml
+Sitemap: https://permitcostguide.com/sitemap.xml
