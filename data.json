@@ -1,389 +1,474 @@
 {
-  "@context": "https://schema.org",
-  "@type": "Dataset",
-  "@id": "https://permitcostguide.com/data.json#dataset",
-  "name": "Permit Cost Guide — North DFW deck cost and permit-fee dataset",
-  "alternateName": "Deck Cost & Permit Calculator data (Frisco, Plano, McKinney, Allen TX)",
-  "url": "https://permitcostguide.com/data.json",
-  "description": "Deck cost and permit-fee estimates for North DFW, Texas, from dated official and local sources. Estimates only; confirm with city.",
-  "inLanguage": "en-US",
-  "dateModified": "2026-12-29",
-  "data_checked": "2026-12-27",
-  "updated": "2026-12-29",
-  "creator": {
-    "@type": "Organization",
-    "@id": "https://permitcostguide.com/#organization",
-    "name": "Permit Cost Guide",
-    "url": "https://permitcostguide.com/"
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "@id": "https://permitcostguide.com/data.json#dataset",
+ "name": "Permit Cost Guide — North DFW deck cost and permit-fee dataset",
+ "alternateName": "Deck Cost & Permit Calculator data (Frisco, Plano, McKinney, Allen TX)",
+ "url": "https://permitcostguide.com/data.json",
+ "description": "Deck cost and permit-fee estimates for North DFW, Texas, from dated official and local sources. Estimates only; confirm with city.",
+ "inLanguage": "en-US",
+ "dateModified": "2026-12-29",
+ "data_checked": "2026-12-27 (materials/other cities); Frisco permit fees verified 2026-12-29 against official City of Frisco sources",
+ "updated": "2026-12-29",
+ "creator": {
+  "@type": "Organization",
+  "@id": "https://permitcostguide.com/#organization",
+  "name": "Permit Cost Guide",
+  "url": "https://permitcostguide.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "@id": "https://permitcostguide.com/#organization",
+  "name": "Permit Cost Guide",
+  "url": "https://permitcostguide.com/"
+ },
+ "spatialCoverage": [
+  {
+   "@type": "City",
+   "name": "Frisco, TX"
   },
-  "publisher": {
-    "@type": "Organization",
-    "@id": "https://permitcostguide.com/#organization",
-    "name": "Permit Cost Guide",
-    "url": "https://permitcostguide.com/"
+  {
+   "@type": "City",
+   "name": "Plano, TX"
   },
-  "spatialCoverage": [
-    {
-      "@type": "City",
-      "name": "Frisco, TX"
-    },
-    {
-      "@type": "City",
-      "name": "Plano, TX"
-    },
-    {
-      "@type": "City",
-      "name": "McKinney, TX"
-    },
-    {
-      "@type": "City",
-      "name": "Allen, TX"
-    }
-  ],
-  "about": [
-    {
-      "@type": "Thing",
-      "name": "Residential deck construction cost"
-    },
-    {
-      "@type": "Thing",
-      "name": "Residential deck permit fees"
-    }
-  ],
-  "keywords": [
-    "deck cost per square foot",
-    "deck permit cost",
-    "Frisco TX",
-    "Plano TX",
-    "McKinney TX",
-    "Allen TX",
-    "composite deck cost"
-  ],
-  "variableMeasured": [
-    {
-      "@type": "PropertyValue",
-      "name": "Installed deck cost by material",
-      "unitText": "USD per sq ft",
-      "description": "Planning ranges before railing, stairs, demolition and permit"
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "Railing cost",
-      "unitText": "USD per linear ft"
-    },
-    {
-      "@type": "PropertyValue",
-      "name": "Deck permit fee basis by city",
-      "unitText": "USD",
-      "description": "Frisco published formula; Plano/McKinney/Allen published-category estimates to confirm"
-    }
-  ],
-  "distribution": [
-    {
-      "@type": "DataDownload",
-      "encodingFormat": "application/json",
-      "contentUrl": "https://permitcostguide.com/data.json"
-    },
-    {
-      "@type": "DataDownload",
-      "encodingFormat": "text/plain",
-      "contentUrl": "https://permitcostguide.com/llms-full.txt",
-      "name": "Full AI-readable summary"
-    }
-  ],
-  "isPartOf": {
-    "@type": "WebSite",
-    "@id": "https://permitcostguide.com/#website",
-    "name": "Permit Cost Guide",
-    "url": "https://permitcostguide.com/"
+  {
+   "@type": "City",
+   "name": "McKinney, TX"
   },
-  "citation": "Permit Cost Guide, North DFW deck cost and permit-fee dataset, updated Dec 29, 2026, data checked Dec 27, 2026, https://permitcostguide.com/data.json",
-  "methodology": "Material/railing ranges from two dated DFW sources checked Dec 27, 2026. Cost-by-size is area multiplied by the per-sq-ft range, excluding railing, stairs, demolition and permit. Permit examples apply each city published formula or closest published fee category to a 192 sq ft (16x12 ft) deck; non-Frisco figures are category estimates to confirm with the city, not exact deck fees. HOA approval is separate from city permit.",
-  "limitations": [
-    "Planning estimates only; not a builder quote or city fee determination.",
-    "Coverage is residential decks in Frisco, Plano, McKinney and Allen, TX only.",
-    "Lot-specific zoning, setbacks, easements and HOA rules not evaluated.",
-    "Fees and material prices change; confirm at application and by written builder quote.",
-    "Quote matching not live and collects nothing as of 2026-12-27."
-  ],
-  "pages": [
-    {
-      "name": "Hub",
-      "url": "https://permitcostguide.com/"
-    },
-    {
-      "name": "Frisco calculator",
-      "url": "https://permitcostguide.com/frisco/"
-    },
-    {
-      "name": "Plano calculator",
-      "url": "https://permitcostguide.com/plano/"
-    },
-    {
-      "name": "McKinney calculator",
-      "url": "https://permitcostguide.com/mckinney/"
-    },
-    {
-      "name": "Allen calculator",
-      "url": "https://permitcostguide.com/allen/"
-    },
-    {
-      "name": "Deck cost guide",
-      "url": "https://permitcostguide.com/deck-cost/"
-    },
-    {
-      "name": "Deck permit guide",
-      "url": "https://permitcostguide.com/deck-permit/"
-    },
-    {
-      "name": "Composite deck cost",
-      "url": "https://permitcostguide.com/composite-deck-cost/"
-    },
-    {
-      "name": "AI Permit Twin prototype",
-      "url": "https://permitcostguide.com/twin/"
-    }
-  ],
-  "materials_per_sqft_installed_usd": {
-    "pine": [
-      25,
-      35
-    ],
-    "cedar": [
-      30,
-      45
-    ],
-    "composite": [
-      40,
-      65
-    ],
-    "pvc_premium_composite": [
-      50,
-      75
-    ]
+  {
+   "@type": "City",
+   "name": "Allen, TX"
+  }
+ ],
+ "about": [
+  {
+   "@type": "Thing",
+   "name": "Residential deck construction cost"
   },
-  "railing_per_linear_ft_usd": {
-    "wood": 55,
-    "aluminum": 78,
-    "composite": 100
+  {
+   "@type": "Thing",
+   "name": "Residential deck permit fees"
+  }
+ ],
+ "keywords": [
+  "deck cost per square foot",
+  "deck permit cost",
+  "Frisco TX",
+  "Plano TX",
+  "McKinney TX",
+  "Allen TX",
+  "composite deck cost"
+ ],
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Installed deck cost by material",
+   "unitText": "USD per sq ft",
+   "description": "Planning ranges before railing, stairs, demolition and permit"
   },
-  "cities": [
-    {
-      "name": "Frisco, TX",
-      "url": "https://permitcostguide.com/frisco/",
-      "permit_required": "Plan on yes; no general deck exemption",
-      "fee_basis": "$75 + $0.59/sq ft, cap $550",
-      "example_16x12_permit_usd": 188.28,
-      "phone": "(972) 292-5301",
-      "fee_confidence": "published_deck_fee_formula_cross_checked",
-      "fee_note": "Formula cross-checked Dec 27, 2026; confirm with Frisco Building Inspections (972) 292-5301. No official Frisco fee-schedule URL linked; other city fees may apply.",
-      "example_16x12_permit_usd_alternatives": [
-        188.28
-      ],
-      "example_deck_area_sqft": 192
-    },
-    {
-      "name": "Plano, TX",
-      "url": "https://permitcostguide.com/plano/",
-      "permit_required": "If deck >30 inches above grade",
-      "fee_basis": "Alteration $0.48/sq ft (min $40) + $45 plan review, or accessory <400 sq ft $75 — confirm classification",
-      "example_16x12_permit_usd": "~137.16 or 75",
-      "fee_confidence": "published_category_estimate_confirm_classification",
-      "fee_note": "No deck-specific fee in sources checked; alteration or accessory category estimate. Confirm classification with Plano Building Inspections.",
-      "example_16x12_permit_usd_alternatives": [
-        137.16,
-        75
-      ],
-      "example_deck_area_sqft": 192
-    },
-    {
-      "name": "McKinney, TX",
-      "url": "https://permitcostguide.com/mckinney/",
-      "permit_required": "Generally yes; detached <120 sq ft carve-out",
-      "fee_basis": "Alteration $0.68/sq ft + $100 plan review — confirm",
-      "example_16x12_permit_usd": "~230.56",
-      "fee_confidence": "published_category_estimate_confirm_classification",
-      "fee_note": "Residential alteration category estimate. Confirm classification with the city.",
-      "example_16x12_permit_usd_alternatives": [
-        230.56
-      ],
-      "example_deck_area_sqft": 192
-    },
-    {
-      "name": "Allen, TX",
-      "url": "https://permitcostguide.com/allen/",
-      "permit_required": "Exempt only if <200 sq ft, <=30 inches, detached, not serving exit door",
-      "fee_basis": "Accessory $75 (120-200 sq ft) / $125 (201-400 sq ft) — confirm",
-      "example_16x12_permit_usd": "75 or 0 if exempt",
-      "fee_confidence": "published_category_estimate_confirm_classification",
-      "fee_note": "Accessory-structure tier estimate, or $0 if all exemption conditions met. Confirm classification with Building & Permitting.",
-      "example_16x12_permit_usd_alternatives": [
-        75,
-        0
-      ],
-      "example_deck_area_sqft": 192
-    }
-  ],
-  "worked_example": {
-    "deck": "16x12 ft composite, 192 sq ft",
-    "build_range_usd": [
-      7680,
-      12480
-    ],
-    "note": "Before railing, stairs, demolition; permit varies by city"
+  {
+   "@type": "PropertyValue",
+   "name": "Railing cost",
+   "unitText": "USD per linear ft"
   },
-  "cost_by_size_usd": {
-    "10 × 10 ft": {
-      "area_sqft": 100,
-      "pine": [
-        2500,
-        3500
-      ],
-      "composite": [
-        4000,
-        6500
-      ]
-    },
-    "12 × 12 ft": {
-      "area_sqft": 144,
-      "pine": [
-        3600,
-        5040
-      ],
-      "composite": [
-        5760,
-        9360
-      ]
-    },
-    "16 × 12 ft": {
-      "area_sqft": 192,
-      "pine": [
-        4800,
-        6720
-      ],
-      "composite": [
-        7680,
-        12480
-      ]
-    },
-    "16 × 20 ft": {
-      "area_sqft": 320,
-      "pine": [
-        8000,
-        11200
-      ],
-      "composite": [
-        12800,
-        20800
-      ]
-    },
-    "20 × 20 ft": {
-      "area_sqft": 400,
-      "pine": [
-        10000,
-        14000
-      ],
-      "composite": [
-        16000,
-        26000
-      ]
-    }
+  {
+   "@type": "PropertyValue",
+   "name": "Deck permit fee basis by city",
+   "unitText": "USD",
+   "description": "Frisco published formula; Plano/McKinney/Allen published-category estimates to confirm"
+  }
+ ],
+ "distribution": [
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/json",
+   "contentUrl": "https://permitcostguide.com/data.json"
   },
-  "guides": [
-    {
-      "name": "Deck cost per sq ft in North DFW",
-      "url": "https://permitcostguide.com/deck-cost/"
-    },
-    {
-      "name": "Deck permit rules and fees compared",
-      "url": "https://permitcostguide.com/deck-permit/"
-    },
-    {
-      "name": "Composite deck cost by size",
-      "url": "https://permitcostguide.com/composite-deck-cost/"
-    }
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "text/plain",
+   "contentUrl": "https://permitcostguide.com/llms-full.txt",
+   "name": "Full AI-readable summary"
+  }
+ ],
+ "isPartOf": {
+  "@type": "WebSite",
+  "@id": "https://permitcostguide.com/#website",
+  "name": "Permit Cost Guide",
+  "url": "https://permitcostguide.com/"
+ },
+ "citation": "Permit Cost Guide, North DFW deck cost and permit-fee dataset, updated Dec 29, 2026; Frisco permit fees verified Dec 29, 2026 against official City of Frisco sources, other data checked Dec 27, 2026, https://permitcostguide.com/data.json",
+ "methodology": "Material/railing ranges from two dated DFW sources checked Dec 27, 2026. Cost-by-size is area multiplied by the per-sq-ft range, excluding railing, stairs, demolition and permit. Frisco permit: official base min($550, $75 + $0.59 x gross sq ft) from City of Frisco fee schedule effective Oct 1, 2026, plus 6% Technology Fee (Ordinance 2026-05-40; city notice effective Aug 1, 2026) = base x 1.06. The $50 non-refundable submittal/application amount is NOT added: Frisco Building Inspections says a submittal fee is a non-refundable portion of the same permit fee, not an additional fee; confirm portal classification. Excludes residential reinspection $50, plan revision $50/hour, work-without-permit double fee and other applicable fees. Non-Frisco examples apply closest published fee category to 192 sq ft and are estimates to confirm. HOA approval is separate.",
+ "limitations": [
+  "Planning estimates only; not a builder quote or city fee determination.",
+  "Coverage is residential decks in Frisco, Plano, McKinney and Allen, TX only.",
+  "Lot-specific zoning, setbacks, easements and HOA rules not evaluated.",
+  "Fees and material prices change; confirm at application and by written builder quote.",
+  "Quote matching not live and collects nothing as of 2026-12-27."
+ ],
+ "pages": [
+  {
+   "name": "Hub",
+   "url": "https://permitcostguide.com/"
+  },
+  {
+   "name": "Frisco calculator",
+   "url": "https://permitcostguide.com/frisco/"
+  },
+  {
+   "name": "Plano calculator",
+   "url": "https://permitcostguide.com/plano/"
+  },
+  {
+   "name": "McKinney calculator",
+   "url": "https://permitcostguide.com/mckinney/"
+  },
+  {
+   "name": "Allen calculator",
+   "url": "https://permitcostguide.com/allen/"
+  },
+  {
+   "name": "Deck cost guide",
+   "url": "https://permitcostguide.com/deck-cost/"
+  },
+  {
+   "name": "Deck permit guide",
+   "url": "https://permitcostguide.com/deck-permit/"
+  },
+  {
+   "name": "Composite deck cost",
+   "url": "https://permitcostguide.com/composite-deck-cost/"
+  },
+  {
+   "name": "AI Permit Twin prototype",
+   "url": "https://permitcostguide.com/twin/"
+  }
+ ],
+ "materials_per_sqft_installed_usd": {
+  "pine": [
+   25,
+   35
   ],
-  "disclosure": "No ads, affiliate links, paid placements, or personal data collection as of 2026-12-27. Quote matching not live.",
-  "sources": [
-    {
-      "name": "TX Fence & Deck Dallas deck cost 2026",
-      "url": "https://www.txfencedeck.com/blog/deck-cost-dallas-tx-2026/",
-      "updated": "2026-12-25"
-    },
-    {
-      "name": "i30 Builders deck prices by size DFW",
-      "url": "https://www.i30builders.com/blog/deck-prices-by-size-dfw/",
-      "date": "2026-12-26"
-    },
-    {
-      "name": "Plano Building Inspections Fee Schedule (effective Jan 2, 2026, Ordinance No. 2025-11-4)",
-      "url": "https://www.plano.gov/asset/465fd3b7-2f75-4bb6-9044-6a62da9fd3ba",
-      "type": "official_city"
-    },
-    {
-      "name": "Plano When is a Permit Required? handout",
-      "url": "https://www.plano.gov/asset/eaf4603a-f732-4289-9bff-f630b3b7c32a",
-      "type": "official_city"
-    },
-    {
-      "name": "Plano Building Inspections",
-      "url": "https://www.plano.gov/building-inspections",
-      "type": "official_city"
-    },
-    {
-      "name": "McKinney city permit fee schedule",
-      "url": "https://www.mckinneytexas.org/DocumentCenter/View/358",
-      "type": "official_city"
-    },
-    {
-      "name": "McKinney Residential Addition/Alteration packet (effective Oct 1, 2025)",
-      "url": "https://www.mckinneytexas.org/DocumentCenter/View/376/Residential-Alt-Addition-Packet",
-      "type": "official_city"
-    },
-    {
-      "name": "McKinney Home Repairs & Permit Information",
-      "url": "https://www.mckinneytexas.org/3350/Home-Repairs-Permit-Information",
-      "type": "official_city"
-    },
-    {
-      "name": "Allen Residential Development Services permit exemptions (R105.2)",
-      "url": "https://www.cityofallen.org/departments/community_development/building_and_permitting/residential_services/index.php#collapse7040b0",
-      "type": "official_city"
-    },
-    {
-      "name": "City of Allen Fee Schedule",
-      "url": "https://www.cityofallen.org/Images/Documents/Business/City%20of%20Allen%20Fee%20Schedule.pdf",
-      "type": "official_city"
-    },
-    {
-      "name": "Texas deck & fence permits by city (Frisco cross-check, Dec 27, 2026)",
-      "url": "https://www.texasdeckandfence.net/guides/deck-fence-building-permits-texas/",
-      "type": "cross_check"
-    },
-    {
-      "name": "GroundMark Frisco residential permits (cross-check, Dec 27, 2026)",
-      "url": "https://www.groundmarkservices.com/jurisdictions/frisco-tx/residential-outdoor/",
-      "type": "cross_check"
-    },
-    {
-      "name": "BuildSpec Frisco permit fees (cross-check, Dec 27, 2026)",
-      "url": "https://buildspec.codes/calculators/permit-fee/tx/frisco",
-      "type": "cross_check"
-    }
+  "cedar": [
+   30,
+   45
   ],
-  "isBasedOn": [
-    "https://www.txfencedeck.com/blog/deck-cost-dallas-tx-2026/",
-    "https://www.i30builders.com/blog/deck-prices-by-size-dfw/",
-    "https://www.plano.gov/asset/465fd3b7-2f75-4bb6-9044-6a62da9fd3ba",
-    "https://www.plano.gov/asset/eaf4603a-f732-4289-9bff-f630b3b7c32a",
-    "https://www.plano.gov/building-inspections",
-    "https://www.mckinneytexas.org/DocumentCenter/View/358",
-    "https://www.mckinneytexas.org/DocumentCenter/View/376/Residential-Alt-Addition-Packet",
-    "https://www.mckinneytexas.org/3350/Home-Repairs-Permit-Information",
-    "https://www.cityofallen.org/departments/community_development/building_and_permitting/residential_services/index.php#collapse7040b0",
-    "https://www.cityofallen.org/Images/Documents/Business/City%20of%20Allen%20Fee%20Schedule.pdf",
-    "https://www.texasdeckandfence.net/guides/deck-fence-building-permits-texas/",
-    "https://www.groundmarkservices.com/jurisdictions/frisco-tx/residential-outdoor/",
-    "https://buildspec.codes/calculators/permit-fee/tx/frisco"
+  "composite": [
+   40,
+   65
+  ],
+  "pvc_premium_composite": [
+   50,
+   75
   ]
+ },
+ "railing_per_linear_ft_usd": {
+  "wood": 55,
+  "aluminum": 78,
+  "composite": 100
+ },
+ "cities": [
+  {
+   "name": "Frisco, TX",
+   "url": "https://permitcostguide.com/frisco/",
+   "permit_required": "Plan on yes; no general deck exemption",
+   "fee_basis": "Official base $75 + $0.59/gross sq ft, cap $550 (City of Frisco fee schedule eff. 2026-10-01, p.3 Outdoor Improvements - Deck), plus 6% Technology Fee on base (Ordinance 2026-05-40; city notice eff. 2026-08-01); estimated total = base x 1.06",
+   "example_16x12_permit_usd": 199.58,
+   "phone": "(972) 292-5301",
+   "fee_confidence": "official_city_fee_schedule_and_ordinance_verified_2026-12-29",
+   "fee_note": "Verified Dec 29, 2026: official schedule eff. Oct 1, 2026; 6% Technology Fee eff. Aug 1, 2026 per city notice. $50 non-refundable submittal/application amount not added - Building Inspections: submittal fee is a non-refundable portion of the same permit fee, not additional; confirm portal classification. Excludes reinspection $50, plan revision $50/hr, double fee if work starts without permit, other applicable fees. Confirm (972) 292-5301.",
+   "example_16x12_permit_usd_alternatives": [
+    199.58
+   ],
+   "example_deck_area_sqft": 192,
+   "example_16x12_base_usd": 188.28,
+   "example_16x12_technology_fee_usd": 11.3,
+   "official_sources": [
+    "https://www.friscotexas.gov/DocumentCenter/View/864",
+    "https://www.friscotexas.gov/DocumentCenter/View/42415/2026-05-40-ORDINANCE",
+    "https://www.friscotexas.gov/1768/Public-Works-Permits",
+    "https://www.friscotexas.gov/395/Building-Inspections"
+   ],
+   "permit_fee_by_size_usd": [
+    {
+     "size": "10x10 ft",
+     "area_sqft": 100,
+     "base": 134.0,
+     "technology_fee_6pct": 8.04,
+     "estimated_city_total": 142.04
+    },
+    {
+     "size": "12x12 ft",
+     "area_sqft": 144,
+     "base": 159.96,
+     "technology_fee_6pct": 9.6,
+     "estimated_city_total": 169.56
+    },
+    {
+     "size": "16x12 ft",
+     "area_sqft": 192,
+     "base": 188.28,
+     "technology_fee_6pct": 11.3,
+     "estimated_city_total": 199.58
+    },
+    {
+     "size": "16x20 ft",
+     "area_sqft": 320,
+     "base": 263.8,
+     "technology_fee_6pct": 15.83,
+     "estimated_city_total": 279.63
+    },
+    {
+     "size": "20x20 ft",
+     "area_sqft": 400,
+     "base": 311.0,
+     "technology_fee_6pct": 18.66,
+     "estimated_city_total": 329.66
+    },
+    {
+     "size": "at base cap",
+     "area_sqft": null,
+     "base": 550.0,
+     "technology_fee_6pct": 33.0,
+     "estimated_city_total": 583.0
+    }
+   ]
+  },
+  {
+   "name": "Plano, TX",
+   "url": "https://permitcostguide.com/plano/",
+   "permit_required": "If deck >30 inches above grade",
+   "fee_basis": "Alteration $0.48/sq ft (min $40) + $45 plan review, or accessory <400 sq ft $75 — confirm classification",
+   "example_16x12_permit_usd": "~137.16 or 75",
+   "fee_confidence": "published_category_estimate_confirm_classification",
+   "fee_note": "No deck-specific fee in sources checked; alteration or accessory category estimate. Confirm classification with Plano Building Inspections.",
+   "example_16x12_permit_usd_alternatives": [
+    137.16,
+    75
+   ],
+   "example_deck_area_sqft": 192
+  },
+  {
+   "name": "McKinney, TX",
+   "url": "https://permitcostguide.com/mckinney/",
+   "permit_required": "Generally yes; detached <120 sq ft carve-out",
+   "fee_basis": "Alteration $0.68/sq ft + $100 plan review — confirm",
+   "example_16x12_permit_usd": "~230.56",
+   "fee_confidence": "published_category_estimate_confirm_classification",
+   "fee_note": "Residential alteration category estimate. Confirm classification with the city.",
+   "example_16x12_permit_usd_alternatives": [
+    230.56
+   ],
+   "example_deck_area_sqft": 192
+  },
+  {
+   "name": "Allen, TX",
+   "url": "https://permitcostguide.com/allen/",
+   "permit_required": "Exempt only if <200 sq ft, <=30 inches, detached, not serving exit door",
+   "fee_basis": "Accessory $75 (120-200 sq ft) / $125 (201-400 sq ft) — confirm",
+   "example_16x12_permit_usd": "75 or 0 if exempt",
+   "fee_confidence": "published_category_estimate_confirm_classification",
+   "fee_note": "Accessory-structure tier estimate, or $0 if all exemption conditions met. Confirm classification with Building & Permitting.",
+   "example_16x12_permit_usd_alternatives": [
+    75,
+    0
+   ],
+   "example_deck_area_sqft": 192
+  }
+ ],
+ "worked_example": {
+  "deck": "16x12 ft composite, 192 sq ft",
+  "build_range_usd": [
+   7680,
+   12480
+  ],
+  "note": "Before railing, stairs, demolition; permit varies by city",
+  "frisco_permit_usd": 199.58,
+  "frisco_all_in_range_usd": [
+   7880,
+   12680
+  ]
+ },
+ "cost_by_size_usd": {
+  "10 × 10 ft": {
+   "area_sqft": 100,
+   "pine": [
+    2500,
+    3500
+   ],
+   "composite": [
+    4000,
+    6500
+   ]
+  },
+  "12 × 12 ft": {
+   "area_sqft": 144,
+   "pine": [
+    3600,
+    5040
+   ],
+   "composite": [
+    5760,
+    9360
+   ]
+  },
+  "16 × 12 ft": {
+   "area_sqft": 192,
+   "pine": [
+    4800,
+    6720
+   ],
+   "composite": [
+    7680,
+    12480
+   ]
+  },
+  "16 × 20 ft": {
+   "area_sqft": 320,
+   "pine": [
+    8000,
+    11200
+   ],
+   "composite": [
+    12800,
+    20800
+   ]
+  },
+  "20 × 20 ft": {
+   "area_sqft": 400,
+   "pine": [
+    10000,
+    14000
+   ],
+   "composite": [
+    16000,
+    26000
+   ]
+  }
+ },
+ "guides": [
+  {
+   "name": "Deck cost per sq ft in North DFW",
+   "url": "https://permitcostguide.com/deck-cost/"
+  },
+  {
+   "name": "Deck permit rules and fees compared",
+   "url": "https://permitcostguide.com/deck-permit/"
+  },
+  {
+   "name": "Composite deck cost by size",
+   "url": "https://permitcostguide.com/composite-deck-cost/"
+  }
+ ],
+ "disclosure": "No ads, affiliate links, paid placements, or personal data collection as of 2026-12-27. Quote matching not live.",
+ "sources": [
+  {
+   "name": "City of Frisco Permit, Inspection and Miscellaneous Consolidated Fee Schedule (effective Oct 1, 2026; p.3 Deck $75 + $0.59/gross sq ft, max $550)",
+   "url": "https://www.friscotexas.gov/DocumentCenter/View/864",
+   "type": "official_city",
+   "verified": "2026-12-29"
+  },
+  {
+   "name": "City of Frisco Ordinance 2026-05-40 (6% Technology Fee on base fee, in addition to base, limited exclusions; passed May 19, 2026)",
+   "url": "https://www.friscotexas.gov/DocumentCenter/View/42415/2026-05-40-ORDINANCE",
+   "type": "official_city",
+   "verified": "2026-12-29"
+  },
+  {
+   "name": "City of Frisco Public Works Permits (Technology Fee effective August 1, 2026 notice)",
+   "url": "https://www.friscotexas.gov/1768/Public-Works-Permits",
+   "type": "official_city",
+   "verified": "2026-12-29"
+  },
+  {
+   "name": "City of Frisco Building Inspections Division (submittal fee is non-refundable portion of same permit fee, not additional; (972) 292-5301)",
+   "url": "https://www.friscotexas.gov/395/Building-Inspections",
+   "type": "official_city",
+   "verified": "2026-12-29"
+  },
+  {
+   "name": "TX Fence & Deck Dallas deck cost 2026",
+   "url": "https://www.txfencedeck.com/blog/deck-cost-dallas-tx-2026/",
+   "updated": "2026-12-25"
+  },
+  {
+   "name": "i30 Builders deck prices by size DFW",
+   "url": "https://www.i30builders.com/blog/deck-prices-by-size-dfw/",
+   "date": "2026-12-26"
+  },
+  {
+   "name": "Plano Building Inspections Fee Schedule (effective Jan 2, 2026, Ordinance No. 2025-11-4)",
+   "url": "https://www.plano.gov/asset/465fd3b7-2f75-4bb6-9044-6a62da9fd3ba",
+   "type": "official_city"
+  },
+  {
+   "name": "Plano When is a Permit Required? handout",
+   "url": "https://www.plano.gov/asset/eaf4603a-f732-4289-9bff-f630b3b7c32a",
+   "type": "official_city"
+  },
+  {
+   "name": "Plano Building Inspections",
+   "url": "https://www.plano.gov/building-inspections",
+   "type": "official_city"
+  },
+  {
+   "name": "McKinney city permit fee schedule",
+   "url": "https://www.mckinneytexas.org/DocumentCenter/View/358",
+   "type": "official_city"
+  },
+  {
+   "name": "McKinney Residential Addition/Alteration packet (effective Oct 1, 2025)",
+   "url": "https://www.mckinneytexas.org/DocumentCenter/View/376/Residential-Alt-Addition-Packet",
+   "type": "official_city"
+  },
+  {
+   "name": "McKinney Home Repairs & Permit Information",
+   "url": "https://www.mckinneytexas.org/3350/Home-Repairs-Permit-Information",
+   "type": "official_city"
+  },
+  {
+   "name": "Allen Residential Development Services permit exemptions (R105.2)",
+   "url": "https://www.cityofallen.org/departments/community_development/building_and_permitting/residential_services/index.php#collapse7040b0",
+   "type": "official_city"
+  },
+  {
+   "name": "City of Allen Fee Schedule",
+   "url": "https://www.cityofallen.org/Images/Documents/Business/City%20of%20Allen%20Fee%20Schedule.pdf",
+   "type": "official_city"
+  },
+  {
+   "name": "Texas deck & fence permits by city (Frisco cross-check, Dec 27, 2026)",
+   "url": "https://www.texasdeckandfence.net/guides/deck-fence-building-permits-texas/",
+   "type": "cross_check"
+  },
+  {
+   "name": "GroundMark Frisco residential permits (cross-check, Dec 27, 2026)",
+   "url": "https://www.groundmarkservices.com/jurisdictions/frisco-tx/residential-outdoor/",
+   "type": "cross_check"
+  },
+  {
+   "name": "BuildSpec Frisco permit fees (cross-check, Dec 27, 2026)",
+   "url": "https://buildspec.codes/calculators/permit-fee/tx/frisco",
+   "type": "cross_check"
+  }
+ ],
+ "isBasedOn": [
+  "https://www.friscotexas.gov/395/Building-Inspections",
+  "https://www.friscotexas.gov/1768/Public-Works-Permits",
+  "https://www.friscotexas.gov/DocumentCenter/View/42415/2026-05-40-ORDINANCE",
+  "https://www.friscotexas.gov/DocumentCenter/View/864",
+  "https://www.txfencedeck.com/blog/deck-cost-dallas-tx-2026/",
+  "https://www.i30builders.com/blog/deck-prices-by-size-dfw/",
+  "https://www.plano.gov/asset/465fd3b7-2f75-4bb6-9044-6a62da9fd3ba",
+  "https://www.plano.gov/asset/eaf4603a-f732-4289-9bff-f630b3b7c32a",
+  "https://www.plano.gov/building-inspections",
+  "https://www.mckinneytexas.org/DocumentCenter/View/358",
+  "https://www.mckinneytexas.org/DocumentCenter/View/376/Residential-Alt-Addition-Packet",
+  "https://www.mckinneytexas.org/3350/Home-Repairs-Permit-Information",
+  "https://www.cityofallen.org/departments/community_development/building_and_permitting/residential_services/index.php#collapse7040b0",
+  "https://www.cityofallen.org/Images/Documents/Business/City%20of%20Allen%20Fee%20Schedule.pdf",
+  "https://www.texasdeckandfence.net/guides/deck-fence-building-permits-texas/",
+  "https://www.groundmarkservices.com/jurisdictions/frisco-tx/residential-outdoor/",
+  "https://buildspec.codes/calculators/permit-fee/tx/frisco"
+ ]
 }

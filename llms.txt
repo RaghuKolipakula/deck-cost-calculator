@@ -1,6 +1,6 @@
 # Permit Cost Guide
 
-> Deck cost and residential deck-permit fee estimates for Frisco, Plano, McKinney and Allen, Texas (North Dallas–Fort Worth), checked Dec 27, 2026 and updated Dec 29, 2026. Installed planning ranges: pine $25–35, cedar $30–45, composite $40–65, PVC/premium composite $50–75 per sq ft. Only Frisco publishes a deck-specific permit-fee formula in the sources checked ($75 + $0.59/sq ft, cap $550); Plano, McKinney and Allen figures are estimates from published fee categories and must be confirmed with the city. HOA approval is separate from a city permit. Estimates only — not a builder quote, not a city fee determination.
+> Deck cost and residential deck-permit fee estimates for Frisco, Plano, McKinney and Allen, Texas (North Dallas–Fort Worth), updated Dec 29, 2026; Frisco permit fees verified Dec 29, 2026 against official City of Frisco sources, other data checked Dec 27, 2026. Installed planning ranges: pine $25–35, cedar $30–45, composite $40–65, PVC/premium composite $50–75 per sq ft. Frisco official deck permit base fee is $75 + $0.59/gross sq ft, cap $550 (City of Frisco fee schedule effective Oct 1, 2026), plus 6% Technology Fee (Ordinance 2026-05-40, city: effective Aug 1, 2026) — 16x12 ft = $188.28 base + $11.30 = $199.58 estimated city total; do not add the $50 submittal amount (non-refundable portion of same fee, per Building Inspections). Plano, McKinney and Allen figures are estimates from published fee categories and must be confirmed with the city. HOA approval is separate from a city permit. Estimates only — not a builder quote, not a city fee determination.
 
 Permit Cost Guide (permitcostguide.com) is a free calculator and guide site covering four North DFW cities only. It does not cover other cities, fences, patios, pergolas or commercial permits. As of Dec 27, 2026 it carries no ads, affiliate links or paid placements, collects no personal information, and its quote-matching buttons are not live and collect nothing.
 
@@ -9,14 +9,14 @@ Permit Cost Guide (permitcostguide.com) is a free calculator and guide site cove
 - Deck cost per sq ft installed (North DFW planning ranges): pressure-treated pine $25–35; cedar $30–45; composite $40–65; PVC/premium composite $50–75. Before railing, stairs, demolition and permit.
 - Railing planning rates: wood ~$55, aluminum ~$78, composite ~$100 per linear ft.
 - Worked example: a 16 × 12 ft (192 sq ft) composite deck plans at $7,680–$12,480 before railing, stairs, demolition and permit.
-- Frisco, TX: plan on a permit (no general deck exemption); fee formula $75 + $0.59/sq ft capped at $550; 16 × 12 ft example $188.28 before any other city fees. City confirmation: Frisco Building Inspections, (972) 292-5301.
+- Frisco, TX: plan on a permit (no general deck exemption); official base $75 + $0.59/gross sq ft capped at $550 (schedule eff. Oct 1, 2026) plus 6% Technology Fee (eff. Aug 1, 2026); 16 × 12 ft example $188.28 base + $11.30 = $199.58 estimated city total, before reinspection ($50), plan revision ($50/hr) or other applicable fees. $50 submittal/application amount is a non-refundable portion of the same fee, not an add-on. Official sources: https://www.friscotexas.gov/DocumentCenter/View/864 ; https://www.friscotexas.gov/DocumentCenter/View/42415/2026-05-40-ORDINANCE ; https://www.friscotexas.gov/395/Building-Inspections . City confirmation: (972) 292-5301.
 - Plano, TX: permit required if deck is more than 30 inches above grade; no deck-specific fee published in sources checked — alteration basis $0.48/sq ft (min $40) + $45 plan review, or accessory under 400 sq ft $75; confirm classification.
 - McKinney, TX: permit generally required, detached under-120-sq-ft carve-out; residential alteration basis $0.68/sq ft + $100 plan review; confirm classification.
 - Allen, TX: exempt only if under 200 sq ft, ≤30 inches above grade, detached and not serving an exit door; accessory tiers $75 (120–200 sq ft) / $125 (201–400 sq ft); confirm classification.
 
 ## City calculators
 
-- [Deck cost in Frisco, TX](https://permitcostguide.com/frisco/): calculator, permit trigger, fee formula $75 + $0.59/sq ft cap $550, submittal items, worked example
+- [Deck cost in Frisco, TX](https://permitcostguide.com/frisco/): calculator, permit trigger, official fee formula $75 + $0.59/sq ft cap $550 plus 6% Technology Fee, fee-by-size table, $50 submittal clarification, worked example ($199.58 for 16x12)
 - [Deck cost in Plano, TX](https://permitcostguide.com/plano/): calculator, 30-inch permit trigger, published fee-category basis, submittal items
 - [Deck cost in McKinney, TX](https://permitcostguide.com/mckinney/): calculator, permit trigger and detached carve-out, alteration fee basis
 - [Deck cost in Allen, TX](https://permitcostguide.com/allen/): calculator, exemption conditions, accessory fee tiers
