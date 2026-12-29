@@ -2,7 +2,7 @@
   "@context": "https://schema.org",
   "name": "Permit Cost Guide",
   "url": "https://permitcostguide.com/",
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "description": "Deck cost and permit-fee estimates for North DFW, Texas, from dated official and local sources. Estimates only; confirm with city.",
   "materials_per_sqft_installed_usd": {
     "pine": [
@@ -78,5 +78,77 @@
       "date": "2026-12-26"
     }
   ],
-  "disclosure": "No ads, affiliate links, paid placements, or personal data collection as of 2026-12-27. Quote matching not live."
+  "disclosure": "No ads, affiliate links, paid placements, or personal data collection as of 2026-12-27. Quote matching not live.",
+  "data_checked": "2026-12-27",
+  "guides": [
+    {
+      "name": "Deck cost per sq ft in North DFW",
+      "url": "https://permitcostguide.com/deck-cost/"
+    },
+    {
+      "name": "Deck permit rules and fees compared",
+      "url": "https://permitcostguide.com/deck-permit/"
+    },
+    {
+      "name": "Composite deck cost by size",
+      "url": "https://permitcostguide.com/composite-deck-cost/"
+    }
+  ],
+  "cost_by_size_usd": {
+    "10 \u00d7 10 ft": {
+      "area_sqft": 100,
+      "pine": [
+        2500,
+        3500
+      ],
+      "composite": [
+        4000,
+        6500
+      ]
+    },
+    "12 \u00d7 12 ft": {
+      "area_sqft": 144,
+      "pine": [
+        3600,
+        5040
+      ],
+      "composite": [
+        5760,
+        9360
+      ]
+    },
+    "16 \u00d7 12 ft": {
+      "area_sqft": 192,
+      "pine": [
+        4800,
+        6720
+      ],
+      "composite": [
+        7680,
+        12480
+      ]
+    },
+    "16 \u00d7 20 ft": {
+      "area_sqft": 320,
+      "pine": [
+        8000,
+        11200
+      ],
+      "composite": [
+        12800,
+        20800
+      ]
+    },
+    "20 \u00d7 20 ft": {
+      "area_sqft": 400,
+      "pine": [
+        10000,
+        14000
+      ],
+      "composite": [
+        16000,
+        26000
+      ]
+    }
+  }
 }
