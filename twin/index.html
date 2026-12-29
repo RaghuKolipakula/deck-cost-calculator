@@ -23,7 +23,7 @@
 var $=function(id){return document.getElementById(id)};var fmt=function(n){return '$'+Math.round(n).toLocaleString('en-US')};
 $('photo').addEventListener('change',function(e){var f=e.target.files[0];if(f){$('img').src=URL.createObjectURL(f);if(window.gtag)gtag('event','twin_photo_preview');}});
 function calc(){var L=+$('len').value||0,W=+$('wid').value||0,a=L*W,p=$('mat').value.split(',').map(Number),city=$('city').value;
-var rail=(2*(L+W))*(+$('rail').value||0); var fee,note;if(city==='frisco'){fee=Math.min(550,75+0.59*a);note='Frisco permit estimate $'+fee.toFixed(2)+' ($75 + $0.59/sq ft, cap $550). Plan on permit.';}
+var rail=(2*(L+W))*(+$('rail').value||0); var fee,note;if(city==='frisco'){fee=Math.min(550,75+0.59*a)*1.06;note='Frisco estimated city total $'+fee.toFixed(2)+' (official base $75 + $0.59/sq ft, cap $550, plus 6% Technology Fee; $50 submittal portion not added). Plan on permit.';}
 else if(city==='plano'){fee=a<400?75:0.48*a+45;note='Plano permit estimate ~$'+fee.toFixed(2)+' — confirm classification; permit if >30 inches above grade.';}
 else if(city==='mckinney'){fee=0.68*a+100;note='McKinney permit estimate ~$'+fee.toFixed(2)+' — confirm; generally permit required.';}
 else{fee=a>=201&&a<=400?125:75;note='Allen permit estimate ~$'+fee.toFixed(2)+' — exempt only if <200 sq ft, low, detached, not exit door; confirm.';}
