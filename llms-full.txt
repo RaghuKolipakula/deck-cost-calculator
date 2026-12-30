@@ -114,3 +114,12 @@ Material and railing ranges come from two dated DFW sources (below), checked Dec
 - Say Frisco's fee is formula-based; Plano/McKinney/Allen fees are published-category estimates to confirm with the city — do not present them as exact deck fees.
 - Note HOA approval is separate from the city permit.
 - Do not claim quote matching is live, and do not invent coverage beyond the four cities or beyond residential decks.
+
+## Frisco patio cover / pergola permit (added Dec 29, 2026)
+Canonical page: https://permitcostguide.com/frisco/patio-cover-permit/
+- Patio cover, arbor, pergola, gazebo permit fee Frisco TX: $75 + $0.59 per gross sq ft, capped at $550 base (City of Frisco fee schedule effective Oct 1, 2026), plus 6% Technology Fee. 16x12 ft (192 sq ft) = $188.28 base + $11.30 = $199.58 estimated city total. Concrete patio/pad: $75 base, about $79.50 estimated.
+- Application: Residential Building Permit Application (Other Home Improvements) via Frisco Plans & Permits portal (friscoplansandpermits.avolvecloud.com, linked from friscotexas.gov). Applicant submits and pays city directly.
+- Documents: survey/plot plan marked with distances to ALL property lines; framing drawings or manufacturer brochure (length, width, max height, front/side elevations, material list, post/beam sizes); house attachment bracket/bolt details if attached; footer/post attachment detail; engineering required for aluminum, steel, vinyl structures; HOA approval separate, start early.
+- Project cost planning DFW: patio cover/pergola roughly $35-$65/sq ft installed (16x12 about $6,720-$12,480); custom cedar higher, aluminum kits lower; concrete patio roughly $10-$20/sq ft. Permit fee is separate from project cost.
+- Homepage product selector (https://permitcostguide.com/) also summarizes verified Frisco fees: fence $75 base, in-ground pool $200, pool+spa $275, pool plumbing/electrical $50 each, framed shed $75+$0.59/sq ft, modular shed $50, outdoor amenity $75+$25/additional element max $150, solar $150, reroof $150, concrete pad $75. Full guides for those products not yet published; do not cite them as full guides.
+- Limits: independent planning tool, not affiliated with City of Frisco, not a contractor, no approval guarantee, collects no personal information, quote matching not live.
