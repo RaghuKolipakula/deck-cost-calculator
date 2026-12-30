@@ -43,63 +43,63 @@ ul{padding-left:1.2rem}li{margin:.35rem 0}
 </section>
 <script>
 const PRODUCTS={
- deck:{icon:'🪵',name:'Deck',tag:'Cost calculator + permit by city',status:'Live guide',
+ deck:{icon:'🪵',name:'Deck',tag:'Cost calculator + permit by city',status:'Full guide',
   permit:'Frisco: plan on yes — no general deck exemption. Plano: if over 30″ above grade. McKinney: generally yes. Allen: exempt only if small, low, detached, not an exit door.',
   fee:'Frisco $75 + $0.59/sq ft (cap $550) + 6% Technology Fee',example:'16×12 ft Frisco deck: $199.58 estimated city total',
   project:'Pine $25–35, cedar $30–45, composite $40–65, PVC $50–75 /sq ft installed. 16×12 composite: $7,680–$12,480 before railing.',
   docs:['Survey/plot plan with setbacks','Framing drawings: post, beam, footing detail','Attachment detail if attached to house','HOA approval (separate)'],
   watch:'Railing, stairs, demolition, and lighting are extra. HOA approval is separate from the city permit.',
   cta:'Open the deck calculator',href:'frisco/'},
- patio:{icon:'🏠',name:'Patio cover / pergola',tag:'Step-by-step Frisco permit guide',status:'Live guide',
+ patio:{icon:'🏠',name:'Patio cover / pergola',tag:'Step-by-step Frisco permit guide',status:'Full guide',
   permit:'Frisco: yes for patio covers, arbors, pergolas, and gazebos. Concrete pad only is a separate, simpler permit.',
   fee:'Frisco $75 + $0.59/sq ft (cap $550) + 6% Technology Fee; concrete pad $75 base',example:'16×12 ft cover: $199.58 estimated; concrete pad: $79.50 estimated',
   project:'DFW planning range roughly $35–$65/sq ft installed for cover/pergola; custom cedar can run higher, aluminum kits lower. 16×12: about $6,720–$12,480.',
   docs:['Survey marked with distances to ALL property lines','Drawings/brochure: dimensions, height, front + side views, materials, post/beam sizes','House-attachment + footer details','Engineering for aluminum, steel, or vinyl','HOA approval — start early'],
   watch:'Fan/lights usually mean electrical work and a licensed electrician. Structures generally cannot sit in an easement.',
   cta:'Start the 7-step patio guide',href:'frisco/patio-cover-permit/'},
- fence:{icon:'🚧',name:'Fence',tag:'Permit, survey, HOA, pool rules',status:'Fee + checklist',
+ fence:{icon:'🚧',name:'Fence',tag:'Permit, survey, HOA, pool rules',status:'Quick answer',
   permit:'Frisco: fence permit application required; replacement fencing around a pool has extra safety requirements.',
   fee:'Frisco fence fee $75 base',example:'About $79.50 estimated with 6% Technology Fee — confirm in portal',
   project:'Price depends on material, height, gates, and removal of the old fence. Get the permit/HOA answer before signing, especially on corner lots and easements.',
   docs:['Survey/plot plan with proposed fence placement marked','HOA approval where required','Pool fence/gate details if around a pool'],
   watch:'Do not assume the old fence line is the property line. Easements and corner-lot rules catch homeowners here.',
   cta:'Full fence guide coming next',href:'#'},
- pool:{icon:'🏊',name:'Pool & spa',tag:'Fees, safety fence, inspections',status:'Fee + checklist',
+ pool:{icon:'🏊',name:'Pool & spa',tag:'Fees, safety fence, inspections',status:'Quick answer',
   permit:'Frisco: yes — residential pool/spa permit, plus plumbing and electrical. Pools in a floodway or 100-year floodplain are prohibited.',
-  fee:'In-ground pool $200; pool + spa $275; plumbing $50; electrical $50; deck/concrete $75',example:'Pool + spa base city fees: $375 before decking and other charges',
+  fee:'In-ground pool $200; pool + spa $275; plumbing $50; electrical $50; deck/concrete $75',example:'Pool + spa: $275 + plumbing $50 + electrical $50 = $375 base, about $397.50 with 6% Technology Fee, before decking',
   project:'A major project — plan on tens of thousands of dollars. The permit fee is tiny next to excavation, equipment, decking, fencing, and electrical/gas work.',
   docs:['Plot plan: pool, deck, equipment, setbacks, distance to house foundation','Pool layout + dimensioned depth profile','Equipment, volume, electrical/gas specifications','Fence and gate locations','Utility stamp; engineer letter if closer than the 1:1 depth-to-foundation rule'],
   watch:'Water edge at least 3 ft from property lines. Permanent safety fencing and gates must pass before pre-plaster. Your pool builder should own drawings and inspections.',
   cta:'Full pool guide coming next',href:'#'},
- shed:{icon:'🛖',name:'Shed',tag:'Size, setbacks, HOA',status:'Fee + checklist',
+ shed:{icon:'🛖',name:'Shed',tag:'Size, setbacks, HOA',status:'Quick answer',
   permit:'Frisco: storage shed / utility structure application required.',
   fee:'Framed shed $75 + $0.59/sq ft (cap $550); modular shed $50 base',example:'10×12 framed shed: $145.80 base, about $154.55 with technology fee',
   project:'Kit price is only part of it — slab/foundation, delivery, assembly, electrical, and HOA rules change the real total.',
   docs:['Survey with shed placement and distances to ALL property lines','Drawings or manufacturer brochure: length, width, maximum height','HOA approval where required'],
   watch:'Height and setbacks are the usual rejection reasons. Check easements before ordering a kit.',
   cta:'Full shed guide coming next',href:'#'},
- kitchen:{icon:'🔥',name:'Outdoor kitchen / fireplace',tag:'Gas, sink, fire safety',status:'Fee + checklist',
+ kitchen:{icon:'🔥',name:'Outdoor kitchen / fireplace',tag:'Gas, sink, fire safety',status:'Quick answer',
   permit:'Frisco: outdoor amenity permit for fireplace/kitchen elements; fire pits have fire-code distance rules.',
   fee:'Outdoor amenity $75 + $25 per additional element, max $150 base',example:'Kitchen + fireplace: $100 base, about $106 with technology fee',
   project:'Appliances, gas line, masonry, counters, and drainage drive cost far more than the permit. Decide gas vs propane and sink drainage early.',
   docs:['Survey with placement and distances to ALL property lines','Front elevation, dimensions, materials, footer details','Appliance list; gas or propane stated','Sink/ice chest must drain to sanitary sewer'],
   watch:'Fire pit: 15 ft from main structure and 10 ft from combustibles unless it meets ANSI requirements. Gas work needs proper permitting/testing.',
   cta:'Full outdoor kitchen guide coming next',href:'#'},
- solar:{icon:'☀️',name:'Solar panels',tag:'Engineering + HOA',status:'Fee + checklist',
+ solar:{icon:'☀️',name:'Solar panels',tag:'Engineering + HOA',status:'Quick answer',
   permit:'Frisco: solar installation permit required; solar on a patio-cover structure must also meet patio-cover requirements.',
   fee:'Frisco solar installation fee $150 base',example:'About $159 estimated with 6% Technology Fee — confirm in portal',
   project:'Compare total system cost, roof age/condition, battery, and utility rules — not just panel price. A roof replacement after solar costs far more.',
   docs:['Stamped engineer letter','Stamped structural drawings','Stamped electrical drawings','Panel specifications and warning labels','HOA approval where required'],
   watch:'Your solar installer should supply the stamped package. Do not sign until roof condition and HOA rules are checked.',
   cta:'Full solar guide coming next',href:'#'},
- roof:{icon:'🏡',name:'Roof replacement',tag:'Reroof permit + materials',status:'Fee + checklist',
+ roof:{icon:'🏡',name:'Roof replacement',tag:'Reroof permit + materials',status:'Quick answer',
   permit:'Frisco: reroof permit listed; residential self-service permits cover reroofing and similar work.',
   fee:'Frisco reroof permit $150 base',example:'About $159 estimated with 6% Technology Fee — confirm in portal',
   project:'Material, pitch, layers, decking repair, and ventilation drive price. Insurance scope and contractor scope are often different documents — compare them line by line.',
   docs:['Permit application (often pulled by roofer)','Material/color approval if HOA requires it','Contractor registration/insurance verification'],
   watch:'Confirm who pulls the permit, who meets the inspector, and what happens if decking damage is found after tear-off.',
   cta:'Full roof guide coming next',href:'#'},
- concrete:{icon:'🧱',name:'Concrete patio / driveway',tag:'Pad, driveway, drainage',status:'Fee + checklist',
+ concrete:{icon:'🧱',name:'Concrete patio / driveway',tag:'Pad, driveway, drainage',status:'Quick answer',
   permit:'Frisco: concrete driveway/pad permit; work in the street right-of-way needs a separate Public Works permit.',
   fee:'Frisco concrete driveway/pad $75 base',example:'About $79.50 estimated with 6% Technology Fee',
   project:'DFW planning range roughly $10–$20/sq ft for broom/stamped concrete. Drainage, rebar, thickness, and removal of old concrete change the quote.',
@@ -108,7 +108,7 @@ const PRODUCTS={
   cta:'Full concrete guide coming next',href:'#'}
 };
 const CITIES=['Frisco','Plano','McKinney','Allen'];
-let city='Frisco', product='patio';
+let city='Frisco', product='deck';
 const citiesEl=document.getElementById('cities'), productsEl=document.getElementById('products'), detail=document.getElementById('detailCard');
 CITIES.forEach(c=>{const b=document.createElement('button');b.className='city'+(c===city?' active':'');b.textContent=c+', TX';b.onclick=()=>{city=c;render();};citiesEl.appendChild(b);});
 Object.entries(PRODUCTS).forEach(([key,p])=>{
@@ -125,9 +125,10 @@ function render(){
     ? 'Frisco is our deepest city: verified fees and document checklists below. Confirm you are inside Frisco city limits — a Frisco mailing address does not always mean you are.'
     : city+' deck guide is live today. Other '+city+' product fees are not verified yet, so we show Frisco content labeled as Frisco — never as '+city+' rules.';
   const cityLabel = city==='Frisco' ? 'Frisco' : (product==='deck' ? city+' / Frisco example' : 'Frisco (example — '+city+' not verified yet)');
+  const unverified = city!=='Frisco' && product!=='deck';
   detail.innerHTML =
    '<div class="kicker">'+cityLabel+' · '+p.name+'</div>'+
-   '<h2 style="margin:.3rem 0">'+p.name+' permit in '+city+', TX</h2>'+
+   '<h2 style="margin:.3rem 0">'+(unverified ? 'We have not verified '+city+' '+p.name.toLowerCase()+' rules yet — Frisco example below' : p.name+' permit in '+city+', TX')+'</h2>'+
    '<div class="detail"><div>'+
    '<table>'+
    '<tr><td>Do I need a permit?</td><td>'+p.permit+'</td></tr>'+
@@ -136,7 +137,7 @@ function render(){
    '</table>'+
    '<div class="warn"><b>Watch out:</b> '+p.watch+'</div>'+
    (p.href==='#'
-     ? '<a class="btn disabled" href="#">'+p.cta+' — collects nothing</a>'
+     ? '<p class="note"><b>Quick answer above is the full checklist for now.</b> A dedicated '+p.name+' guide page is planned; nothing to submit and nothing collected.</p>'
      : '<a class="btn" href="'+p.href+'">'+p.cta+' →</a>')+
    '<p class="note">Free guide. No email required. Quote matching is not live yet; when it launches, any paid relationship will be disclosed before you submit anything.</p>'+
    '</div><div><h3 style="margin-top:0">Documents to prepare</h3><ul>'+
