@@ -50,6 +50,13 @@ Frisco permit fee by size (base + 6% Technology Fee = estimated city total):
 - At base cap: $550.00 + $33.00 = $583.00
 Worked all-in example: 16 × 12 ft composite build $7,680–$12,480 + $199.58 permit = $7,880–$12,680 before railing, stairs, demolition.
 
+Frisco deck cost by size (pine $25–35/sq ft, composite $40–65/sq ft installed, before railing/stairs/demolition; permit incl. 6% Technology Fee; combined = composite + permit, rounded):
+- 10 × 10 ft (100 sq ft): pine $2,500–$3,500; composite $4,000–$6,500; permit $142.04; composite + permit $4,142–$6,642
+- 12 × 12 ft (144 sq ft): pine $3,600–$5,040; composite $5,760–$9,360; permit $169.56; composite + permit $5,930–$9,530
+- 16 × 12 ft (192 sq ft): pine $4,800–$6,720; composite $7,680–$12,480; permit $199.58; composite + permit $7,880–$12,680
+- 16 × 20 ft (320 sq ft): pine $8,000–$11,200; composite $12,800–$20,800; permit $279.63; composite + permit $13,080–$21,080
+- 20 × 20 ft (400 sq ft): pine $10,000–$14,000; composite $16,000–$26,000; permit $329.66; composite + permit $16,330–$26,330
+
 ### Plano, TX — https://permitcostguide.com/plano/
 Permit: required if deck is more than 30 inches above grade. Fee: no deck-specific fee in the sources checked; estimate uses Building Inspections Fee Schedule categories (effective Jan 2, 2026, Ordinance No. 2025-11-4) — residential alteration $0.48/sq ft (min $40) + $45 plan review, or accessory structure under 400 sq ft $75. Example 16 × 12 ft: about $137.16 or $75. Confidence: published-category estimate; confirm classification with Plano Building Inspections.
 

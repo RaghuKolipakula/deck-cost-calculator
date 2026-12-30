@@ -112,7 +112,7 @@
    "url": "https://permitcostguide.com/"
   },
   {
-   "name": "Frisco calculator",
+   "name": "Deck cost & permit cost in Frisco, TX (calculator)",
    "url": "https://permitcostguide.com/frisco/"
   },
   {
@@ -232,7 +232,95 @@
      "technology_fee_6pct": 33.0,
      "estimated_city_total": 583.0
     }
-   ]
+   ],
+   "deck_cost_by_size_usd": [
+    {
+     "size": "10x10 ft",
+     "area_sqft": 100,
+     "pine_build_range": [
+      2500,
+      3500
+     ],
+     "composite_build_range": [
+      4000,
+      6500
+     ],
+     "permit_incl_technology_fee": 142.04,
+     "composite_plus_permit_range_rounded": [
+      4142,
+      6642
+     ]
+    },
+    {
+     "size": "12x12 ft",
+     "area_sqft": 144,
+     "pine_build_range": [
+      3600,
+      5040
+     ],
+     "composite_build_range": [
+      5760,
+      9360
+     ],
+     "permit_incl_technology_fee": 169.56,
+     "composite_plus_permit_range_rounded": [
+      5930,
+      9530
+     ]
+    },
+    {
+     "size": "16x12 ft",
+     "area_sqft": 192,
+     "pine_build_range": [
+      4800,
+      6720
+     ],
+     "composite_build_range": [
+      7680,
+      12480
+     ],
+     "permit_incl_technology_fee": 199.58,
+     "composite_plus_permit_range_rounded": [
+      7880,
+      12680
+     ]
+    },
+    {
+     "size": "16x20 ft",
+     "area_sqft": 320,
+     "pine_build_range": [
+      8000,
+      11200
+     ],
+     "composite_build_range": [
+      12800,
+      20800
+     ],
+     "permit_incl_technology_fee": 279.63,
+     "composite_plus_permit_range_rounded": [
+      13080,
+      21080
+     ]
+    },
+    {
+     "size": "20x20 ft",
+     "area_sqft": 400,
+     "pine_build_range": [
+      10000,
+      14000
+     ],
+     "composite_build_range": [
+      16000,
+      26000
+     ],
+     "permit_incl_technology_fee": 329.66,
+     "composite_plus_permit_range_rounded": [
+      16330,
+      26330
+     ]
+    }
+   ],
+   "deck_cost_by_size_note": "Build ranges = area x pine $25-35 / composite $40-65 per sq ft installed, before railing, stairs, demolition. Permit = min($550, $75 + $0.59 x gross sq ft) x 1.06 incl. 6% Technology Fee. Combined rounded to nearest dollar."
   },
   {
    "name": "Plano, TX",

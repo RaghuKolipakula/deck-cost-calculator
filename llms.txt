@@ -16,7 +16,7 @@ Permit Cost Guide (permitcostguide.com) is a free calculator and guide site cove
 
 ## City calculators
 
-- [Deck cost in Frisco, TX](https://permitcostguide.com/frisco/): calculator, permit trigger, official fee formula $75 + $0.59/sq ft cap $550 plus 6% Technology Fee, fee-by-size table, $50 submittal clarification, worked example ($199.58 for 16x12)
+- [Deck cost & permit cost in Frisco, TX](https://permitcostguide.com/frisco/): Frisco deck cost calculator, deck cost by size (pine/composite + permit), permit trigger and requirements, official fee formula $75 + $0.59/sq ft cap $550 plus 6% Technology Fee, fee-by-size table, $50 submittal clarification, worked example (16x12 composite $7,680–$12,480 + $199.58 permit = $7,880–$12,680)
 - [Deck cost in Plano, TX](https://permitcostguide.com/plano/): calculator, 30-inch permit trigger, published fee-category basis, submittal items
 - [Deck cost in McKinney, TX](https://permitcostguide.com/mckinney/): calculator, permit trigger and detached carve-out, alteration fee basis
 - [Deck cost in Allen, TX](https://permitcostguide.com/allen/): calculator, exemption conditions, accessory fee tiers
