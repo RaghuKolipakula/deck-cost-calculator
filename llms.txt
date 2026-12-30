@@ -41,3 +41,7 @@ Cite as: Permit Cost Guide, page title, updated Dec 29, 2026, data checked Dec 2
 ## Optional
 
 - [AI Permit Twin](https://permitcostguide.com/twin/): free prototype — backyard-photo deck preview in the browser (photo not uploaded), cost and permit estimate, printable packet. Scaled overlay, not architectural rendering or engineering.
+
+Value-add: certainty before builder deposit — verified city fee + total project range + documents + who pulls permit + deposit checklist, city-specific. Frisco 16x12 deck/patio $199.58; composite all-in $7,880-$12,680 before railing.
+
+- [Frisco permit clause & quote audit](https://permitcostguide.com/frisco/permit-clause-audit/): copy-paste builder permit clause, 7 quote red flags, 16x12 permit $199.58 estimated, $29 audit test not live, no intake.
